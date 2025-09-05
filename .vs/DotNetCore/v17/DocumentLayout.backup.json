@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\DotNetCore\\DotNetCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\components\\topproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\components\\topproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\components\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\components\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\product\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\product\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\shared\\_websitelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\shared\\_websitelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|d:\\project\\dotnetcore\\dotnetcore\\productinfo\\views\\shared\\product\\_partialproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{561CB642-92B9-409F-81D7-589651F8603F}|ProductInfo\\ProductInfo.csproj|solutionrelative:productinfo\\views\\shared\\product\\_partialproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T14:23:46.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Components\\Default.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Components\\Default.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Components\\Default.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Components\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:04:09.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TopProductsViewComponent.cs",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Components\\TopProductsViewComponent.cs",
+              "RelativeDocumentMoniker": "ProductInfo\\Components\\TopProductsViewComponent.cs",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Components\\TopProductsViewComponent.cs",
+              "RelativeToolTip": "ProductInfo\\Components\\TopProductsViewComponent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:54:52.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductList.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Product\\ProductList.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Product\\ProductList.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Product\\ProductList.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Product\\ProductList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:57:55.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_PartialProduct.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Shared\\Product\\_PartialProduct.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Shared\\Product\\_PartialProduct.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Shared\\Product\\_PartialProduct.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Shared\\Product\\_PartialProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:36:59.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:00:12.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_WebsiteLayout.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Shared\\_WebsiteLayout.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Shared\\_WebsiteLayout.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Shared\\_WebsiteLayout.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Shared\\_WebsiteLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T10:01:20.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T10:11:40.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T10:09:41.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductInfo\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductInfo\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDIAAACeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:07:53.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductInfo\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\Project\\DotNetCore\\DotNetCore\\ProductInfo\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "ProductInfo\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T10:07:23.711Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
